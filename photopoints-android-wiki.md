@@ -1,6 +1,3 @@
-## photopoints-android ##
-
-
 ### The App ###
 * Purpose of the application
 * Primary feature set
